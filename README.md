@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0036-valid-sudoku) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0242-valid-anagram) |
@@ -688,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/0125-valid-palindrome) |
