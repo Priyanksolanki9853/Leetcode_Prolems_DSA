@@ -906,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1280-students-and-examinations](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/1633-percentage-of-users-attended-a-contest) |
+| [1667-fix-names-in-a-table](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/1729-find-followers-count) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Priyanksolanki9853/Leetcode_Prolems_DSA/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
